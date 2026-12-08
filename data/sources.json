@@ -1,0 +1,15 @@
+{
+  "description": "每週自動同步來源設定檔。將 enabled 設為 true 並填入公開 CSV、JSON 或 HTML 排行榜網址，GitHub Actions 每週一台灣時間 08:00 會自動抓取並更新網站。",
+  "sources": [
+    {
+      "id": "example_google_sheet_csv",
+      "name": "範例：自訂公開 Google 試算表或政府開放資料 CSV",
+      "library": "自訂縣市圖書館",
+      "year": 2025,
+      "url": "https://example.com/library_top_books.csv",
+      "enabled": false,
+      "insecure": false,
+      "note": "將您整理好的 Google 試算表「發佈到網路（CSV 格式）」或 data.gov.tw CSV 連結貼於此並將 enabled 改為 true，即可每週自動更新。"
+    }
+  ]
+}

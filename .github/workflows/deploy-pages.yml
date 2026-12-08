@@ -1,12 +1,15 @@
-name: 部署台灣圖書館借閱排行榜至 GitHub Pages
+name: 每週自動更新資料並部署 GitHub Pages
 
 on:
   push:
     branches: ["main"]
+  schedule:
+    # 每週一 UTC 00:00（台灣時間每週一上午 08:00）自動執行同步與發佈
+    - cron: "0 0 * * 1"
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -15,22 +18,46 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  sync-and-build:
     runs-on: ubuntu-latest
     steps:
       - name: 簽出程式碼
         uses: actions/checkout@v4
 
-      - name: 設定 GitHub Pages
-        uses: actions/configure-pages@v5
+      - name: 設定 Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 執行每週自動同步與資料彙整
+        run: python cli.py sync
+
+      - name: 若資料有更新則自動提交回 main 分支
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ web/data/rankings.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: 每週自動同步並更新圖書館借閱排行榜資料"
+            git push
+          else
+            echo "資料無變動，略過 commit。"
+          fi
 
       - name: 上傳 web 靜態網站檔案
         uses: actions/upload-pages-artifact@v3
         with:
           path: "web"
+
+  deploy:
+    needs: sync-and-build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: 設定 GitHub Pages
+        uses: actions/configure-pages@v5
 
       - name: 發佈至 GitHub Pages
         id: deployment

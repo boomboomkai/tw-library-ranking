@@ -27,6 +27,8 @@ from scraper.fetcher import fetch_from_url, load_local_file, parse_csv_text
 ROOT_DIR = Path(__file__).resolve().parent
 RAW_DIR = ROOT_DIR / "data" / "raw"
 OUTPUT_DIR = ROOT_DIR / "data" / "output"
+SOURCES_CONFIG_PATH = ROOT_DIR / "data" / "sources.json"
+SYNC_STATUS_PATH = OUTPUT_DIR / "sync_status.json"
 WEB_DIR = ROOT_DIR / "web"
 WEB_JSON_PATH = WEB_DIR / "data" / "rankings.json"
 OUTPUT_CSV_PATH = OUTPUT_DIR / "tw_library_ranking.csv"
@@ -87,6 +89,52 @@ def cmd_import(args: argparse.Namespace) -> None:
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     out_file.write_text(json.dumps(records, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"[成功] 已匯入 {len(records)} 筆紀錄 -> {out_file}")
+    cmd_build()
+
+
+def cmd_sync() -> None:
+    """依 data/sources.json 自動抓取所有已啟用的公開來源並重新彙整。"""
+    results: list[dict] = []
+    enabled_sources: list[dict] = []
+
+    if SOURCES_CONFIG_PATH.exists():
+        cfg = json.loads(SOURCES_CONFIG_PATH.read_text(encoding="utf-8"))
+        enabled_sources = [s for s in cfg.get("sources", []) if s.get("enabled")]
+
+    print(f"[同步] 讀取 {SOURCES_CONFIG_PATH.name}，共 {len(enabled_sources)} 個已啟用來源。")
+    RAW_DIR.mkdir(parents=True, exist_ok=True)
+
+    for src in enabled_sources:
+        sid = _safe_filename(src.get("id") or src.get("library") or "source")
+        url = src.get("url", "").strip()
+        library = src.get("library", "自動同步來源")
+        year = int(src.get("year", datetime.now().year))
+        insecure = bool(src.get("insecure", False))
+
+        if not url:
+            continue
+
+        try:
+            records = fetch_from_url(url=url, library=library, year=year, insecure=insecure)
+            if records:
+                out_file = RAW_DIR / f"auto_{sid}.json"
+                out_file.write_text(json.dumps(records, ensure_ascii=False, indent=2), encoding="utf-8")
+                results.append({"id": sid, "library": library, "status": "ok", "count": len(records)})
+                print(f"  [OK] {library}：更新 {len(records)} 筆 -> {out_file.name}")
+            else:
+                results.append({"id": sid, "library": library, "status": "empty", "count": 0})
+                print(f"  [略過] {library}：未解析到有效書目（保留既有資料）")
+        except Exception as exc:
+            results.append({"id": sid, "library": library, "status": "error", "error": str(exc)})
+            print(f"  [錯誤] {library}：{exc}（保留既有資料，繼續執行）")
+
+    status_payload = {
+        "last_sync_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+        "enabled_count": len(enabled_sources),
+        "results": results,
+    }
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    SYNC_STATUS_PATH.write_text(json.dumps(status_payload, ensure_ascii=False, indent=2), encoding="utf-8")
     cmd_build()
 
 
@@ -181,6 +229,7 @@ def main() -> None:
     sub = parser.add_subparsers(dest="command", required=True)
 
     sub.add_parser("build", help="彙整 data/raw/ 內所有資料並產出 JSON、CSV 與 Markdown 報表")
+    sub.add_parser("sync", help="依 data/sources.json 自動抓取已啟用來源並重新彙整（每週排程用）")
 
     p_fetch = sub.add_parser("fetch", help="從公開網址抓取 CSV、JSON 或 HTML 排行榜")
     p_fetch.add_argument("--url", required=True, help="目標公開資料網址")
@@ -203,6 +252,8 @@ def main() -> None:
     args = parser.parse_args()
     if args.command == "build":
         cmd_build()
+    elif args.command == "sync":
+        cmd_sync()
     elif args.command == "fetch":
         cmd_fetch(args)
     elif args.command == "import":
