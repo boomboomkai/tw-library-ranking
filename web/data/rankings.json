@@ -1,0 +1,2175 @@
+{
+  "generated_at": "2026-12-08 16:50:06",
+  "summary": {
+    "total_records": 50,
+    "unique_books": 40,
+    "total_libraries": 4,
+    "years": [
+      2025,
+      2024
+    ],
+    "category_counts": {
+      "文學類": 9,
+      "非文學類": 16,
+      "童書／繪本": 15
+    },
+    "category_leaders": {
+      "文學類": {
+        "title": "不便利的便利店",
+        "author": "金浩然",
+        "composite_score": 123.0,
+        "count": 9
+      },
+      "非文學類": {
+        "title": "原子習慣：細微改變帶來巨大成就的實證法則",
+        "author": "詹姆斯．克利爾",
+        "composite_score": 128.0,
+        "count": 16
+      },
+      "童書／繪本": {
+        "title": "小雞去露營",
+        "author": "工藤紀子",
+        "composite_score": 100.0,
+        "count": 15
+      }
+    }
+  },
+  "years": [
+    2025,
+    2024
+  ],
+  "libraries": [
+    "國家圖書館（全國公共圖書館）",
+    "國立公共資訊圖書館",
+    "新北市立圖書館",
+    "臺北市立圖書館"
+  ],
+  "categories": [
+    "文學類",
+    "非文學類",
+    "童書／繪本"
+  ],
+  "aggregated_books": [
+    {
+      "book_key": "原子習慣",
+      "title": "原子習慣：細微改變帶來巨大成就的實證法則",
+      "author": "詹姆斯．克利爾",
+      "publisher": "",
+      "category": "非文學類",
+      "subcategories": [
+        "自我成長"
+      ],
+      "best_rank": 1,
+      "composite_score": 128.0,
+      "total_borrow_count": null,
+      "appearances": 3,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）",
+        "國立公共資訊圖書館",
+        "臺北市立圖書館"
+      ],
+      "years": [
+        2025,
+        2024
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2024": 1,
+        "2025": 1
+      },
+      "trend": "steady",
+      "rank_delta": 0,
+      "note": "113 年全國公共圖書館總借閱榜冠軍，連續多年穩居榜首。",
+      "sources": [
+        "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
+        "國立公共資訊圖書館年度借閱排行榜公開重點",
+        "臺北市立圖書館《臺北閱讀力觀察報告》公開重點"
+      ],
+      "overall_rank": 1
+    },
+    {
+      "book_key": "被討厭的勇氣",
+      "title": "被討厭的勇氣：自我啟發之父「阿德勒」的教導",
+      "author": "岸見一郎、古賀史健",
+      "publisher": "",
+      "category": "非文學類",
+      "subcategories": [
+        "心理哲學"
+      ],
+      "best_rank": 1,
+      "composite_score": 128.0,
+      "total_borrow_count": null,
+      "appearances": 3,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）",
+        "新北市立圖書館"
+      ],
+      "years": [
+        2025,
+        2024
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2024": 3,
+        "2025": 1
+      },
+      "trend": "up",
+      "rank_delta": 2,
+      "note": "第五度重回哲學類榜首，並奪下 114 年全國總借閱冠軍。",
+      "sources": [
+        "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
+        "新北市立圖書館年度熱門借閱公開重點"
+      ],
+      "overall_rank": 2
+    },
+    {
+      "book_key": "不便利的便利店",
+      "title": "不便利的便利店",
+      "author": "金浩然",
+      "publisher": "",
+      "category": "文學類",
+      "subcategories": [
+        "療癒小說"
+      ],
+      "best_rank": 2,
+      "composite_score": 123.0,
+      "total_borrow_count": null,
+      "appearances": 3,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）",
+        "臺北市立圖書館"
+      ],
+      "years": [
+        2025,
+        2024
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2024": 4,
+        "2025": 2
+      },
+      "trend": "up",
+      "rank_delta": 2,
+      "note": "韓系療癒小說代表作，連續兩年霸榜語言文學熱門前茅。",
+      "sources": [
+        "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
+        "臺北市立圖書館《臺北閱讀力觀察報告》公開重點"
+      ],
+      "overall_rank": 3
+    },
+    {
+      "book_key": "世界上最透明的故事",
+      "title": "世界上最透明的故事",
+      "author": "杉井光",
+      "publisher": "",
+      "category": "文學類",
+      "subcategories": [
+        "推理懸疑"
+      ],
+      "best_rank": 2,
+      "composite_score": 109.0,
+      "total_borrow_count": null,
+      "appearances": 2,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）",
+        "新北市立圖書館"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 2
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "結合實體紙本排版工藝的話題懸疑小說，引發圖書館預約潮。",
+      "sources": [
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
+        "新北市立圖書館年度熱門借閱公開重點"
+      ],
+      "overall_rank": 4
+    },
+    {
+      "book_key": "蛤蟆先生去看心理師",
+      "title": "蛤蟆先生去看心理師",
+      "author": "羅伯．狄保德",
+      "publisher": "",
+      "category": "非文學類",
+      "subcategories": [
+        "心理哲學"
+      ],
+      "best_rank": 2,
+      "composite_score": 109.0,
+      "total_borrow_count": null,
+      "appearances": 2,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）",
+        "臺北市立圖書館"
+      ],
+      "years": [
+        2025,
+        2024
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2024": 2,
+        "2025": 2
+      },
+      "trend": "steady",
+      "rank_delta": 0,
+      "note": "以童話寓言深入淺出介紹諮商心理學，實體與電子書皆大熱。",
+      "sources": [
+        "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
+        "臺北市立圖書館《臺北閱讀力觀察報告》公開重點"
+      ],
+      "overall_rank": 5
+    },
+    {
+      "book_key": "名偵探柯南",
+      "title": "名偵探柯南",
+      "author": "青山剛昌",
+      "publisher": "",
+      "category": "文學類",
+      "subcategories": [
+        "漫畫／推理"
+      ],
+      "best_rank": 1,
+      "composite_score": 100.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 1
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "第七度奪下全國公共圖書館漫畫類借閱冠軍。",
+      "sources": [
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（漫畫類）"
+      ],
+      "overall_rank": 6
+    },
+    {
+      "book_key": "小雞去露營",
+      "title": "小雞去露營",
+      "author": "工藤紀子",
+      "publisher": "",
+      "category": "童書／繪本",
+      "subcategories": [
+        "0-5歲嬰幼兒繪本"
+      ],
+      "best_rank": 1,
+      "composite_score": 100.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 1
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "114 年 0-5 歲嬰幼兒圖書借閱冠軍，呼應親子露營熱潮。",
+      "sources": [
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
+      ],
+      "overall_rank": 7
+    },
+    {
+      "book_key": "我可能錯了",
+      "title": "我可能錯了：森林智者的最後一堂人生課",
+      "author": "比約恩．納提科．林德布勞",
+      "publisher": "",
+      "category": "非文學類",
+      "subcategories": [
+        "心理哲學"
+      ],
+      "best_rank": 1,
+      "composite_score": 100.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "新北市立圖書館"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 1
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "心靈療癒與放下執念的跨館暢銷作。",
+      "sources": [
+        "新北市立圖書館年度熱門借閱公開重點"
+      ],
+      "overall_rank": 8
+    },
+    {
+      "book_key": "神奇樹屋系列",
+      "title": "神奇樹屋系列",
+      "author": "瑪麗．波．奧斯本",
+      "publisher": "",
+      "category": "童書／繪本",
+      "subcategories": [
+        "6-11歲兒童橋樑書"
+      ],
+      "best_rank": 1,
+      "composite_score": 100.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國立公共資訊圖書館"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 1
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "台灣學童最愛的知識冒險橋樑書系列。",
+      "sources": [
+        "國立公共資訊圖書館年度借閱排行榜公開重點"
+      ],
+      "overall_rank": 9
+    },
+    {
+      "book_key": "關於我轉生變成史萊姆這檔事",
+      "title": "關於我轉生變成史萊姆這檔事",
+      "author": "伏瀨",
+      "publisher": "",
+      "category": "文學類",
+      "subcategories": [
+        "輕小說"
+      ],
+      "best_rank": 1,
+      "composite_score": 100.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國立公共資訊圖書館"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 1
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "國資圖文學類／輕小說高人氣榜首。",
+      "sources": [
+        "國立公共資訊圖書館年度借閱排行榜公開重點"
+      ],
+      "overall_rank": 10
+    },
+    {
+      "book_key": "麵包小偷",
+      "title": "麵包小偷",
+      "author": "柴田啟子",
+      "publisher": "",
+      "category": "童書／繪本",
+      "subcategories": [
+        "0-5歲嬰幼兒繪本"
+      ],
+      "best_rank": 1,
+      "composite_score": 100.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2024
+      ],
+      "latest_year": 2024,
+      "rank_by_year": {
+        "2024": 1
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "日本超人氣幽默繪本系列，風靡台灣親子圖書館。",
+      "sources": [
+        "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
+      ],
+      "overall_rank": 11
+    },
+    {
+      "book_key": "全知讀者視角",
+      "title": "全知讀者視角",
+      "author": "sing N song",
+      "publisher": "",
+      "category": "文學類",
+      "subcategories": [
+        "輕小說／奇幻"
+      ],
+      "best_rank": 2,
+      "composite_score": 95.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國立公共資訊圖書館"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 2
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "跨小說與網漫改編熱潮，預約人數居高不下。",
+      "sources": [
+        "國立公共資訊圖書館年度借閱排行榜公開重點"
+      ],
+      "overall_rank": 12
+    },
+    {
+      "book_key": "好忙的除夕",
+      "title": "好忙的除夕",
+      "author": "翁藝珊",
+      "publisher": "",
+      "category": "童書／繪本",
+      "subcategories": [
+        "台灣本土繪本"
+      ],
+      "best_rank": 2,
+      "composite_score": 95.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2024
+      ],
+      "latest_year": 2024,
+      "rank_by_year": {
+        "2024": 2
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "展現台灣年節文化與家庭團圓溫度的本土原創繪本。",
+      "sources": [
+        "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
+      ],
+      "overall_rank": 13
+    },
+    {
+      "book_key": "怪傑佐羅力系列",
+      "title": "怪傑佐羅力系列",
+      "author": "原裕",
+      "publisher": "",
+      "category": "童書／繪本",
+      "subcategories": [
+        "6-11歲兒童橋樑書"
+      ],
+      "best_rank": 2,
+      "composite_score": 95.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國立公共資訊圖書館"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 2
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "小學中低年級自主閱讀長青霸榜系列。",
+      "sources": [
+        "國立公共資訊圖書館年度借閱排行榜公開重點"
+      ],
+      "overall_rank": 14
+    },
+    {
+      "book_key": "慢小黃出任務",
+      "title": "慢小黃出任務",
+      "author": "宮西達也",
+      "publisher": "",
+      "category": "童書／繪本",
+      "subcategories": [
+        "0-5歲嬰幼兒繪本"
+      ],
+      "best_rank": 2,
+      "composite_score": 95.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 2
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "宮西達也溫情新作，傳達溫柔與慢活價值。",
+      "sources": [
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
+      ],
+      "overall_rank": 15
+    },
+    {
+      "book_key": "葬送的芙莉蓮",
+      "title": "葬送的芙莉蓮",
+      "author": "山田鐘人、阿部司",
+      "publisher": "",
+      "category": "文學類",
+      "subcategories": [
+        "漫畫／奇幻"
+      ],
+      "best_rank": 2,
+      "composite_score": 95.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 2
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "動畫熱播帶動圖書館實體漫畫借閱飆升。",
+      "sources": [
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（漫畫類）"
+      ],
+      "overall_rank": 16
+    },
+    {
+      "book_key": "持續買進",
+      "title": "持續買進：資料科學家的投資終極解答",
+      "author": "尼克．馬朱利",
+      "publisher": "",
+      "category": "非文學類",
+      "subcategories": [
+        "理財投資"
+      ],
+      "best_rank": 5,
+      "composite_score": 94.0,
+      "total_borrow_count": null,
+      "appearances": 2,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）",
+        "臺北市立圖書館"
+      ],
+      "years": [
+        2025,
+        2024
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2024": 7,
+        "2025": 5
+      },
+      "trend": "up",
+      "rank_delta": 2,
+      "note": "資料實證長期投資策略，深受上班族讀者青睞。",
+      "sources": [
+        "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
+        "臺北市立圖書館《臺北閱讀力觀察報告》公開重點"
+      ],
+      "overall_rank": 17
+    },
+    {
+      "book_key": "火來了快跑",
+      "title": "火來了，快跑",
+      "author": "大師兄",
+      "publisher": "",
+      "category": "非文學類",
+      "subcategories": [
+        "生命關懷"
+      ],
+      "best_rank": 5,
+      "composite_score": 94.0,
+      "total_borrow_count": null,
+      "appearances": 2,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2025,
+        2024
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2024": 5,
+        "2025": 7
+      },
+      "trend": "down",
+      "rank_delta": -2,
+      "note": "火化場第一線生命故事，與接體員系列雙雙攻佔總榜。",
+      "sources": [
+        "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》"
+      ],
+      "overall_rank": 18
+    },
+    {
+      "book_key": "吉伊卡哇",
+      "title": "吉伊卡哇：這又小又可愛的傢伙",
+      "author": "Nagano",
+      "publisher": "",
+      "category": "文學類",
+      "subcategories": [
+        "漫畫／療癒"
+      ],
+      "best_rank": 3,
+      "composite_score": 90.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 3
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "跨年齡層爆紅療癒系漫畫，114 年強勢入榜。",
+      "sources": [
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（漫畫類）"
+      ],
+      "overall_rank": 19
+    },
+    {
+      "book_key": "我是霸王龍",
+      "title": "我是霸王龍",
+      "author": "宮西達也",
+      "publisher": "",
+      "category": "童書／繪本",
+      "subcategories": [
+        "0-5歲嬰幼兒繪本"
+      ],
+      "best_rank": 3,
+      "composite_score": 90.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 3
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "恐龍系列經典情感繪本，家長親子共讀首選。",
+      "sources": [
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
+      ],
+      "overall_rank": 20
+    },
+    {
+      "book_key": "朱瑞福的游泳課",
+      "title": "朱瑞福的游泳課",
+      "author": "賴馬、賴曉妍",
+      "publisher": "",
+      "category": "童書／繪本",
+      "subcategories": [
+        "台灣本土繪本"
+      ],
+      "best_rank": 3,
+      "composite_score": 90.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2024
+      ],
+      "latest_year": 2024,
+      "rank_by_year": {
+        "2024": 3
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "台灣人氣繪本作家賴馬系列作品，鼓勵孩子勇敢學習。",
+      "sources": [
+        "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
+      ],
+      "overall_rank": 21
+    },
+    {
+      "book_key": "科學實驗王系列",
+      "title": "科學實驗王系列",
+      "author": "Story a.",
+      "publisher": "",
+      "category": "童書／繪本",
+      "subcategories": [
+        "兒童知識漫畫"
+      ],
+      "best_rank": 3,
+      "composite_score": 90.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國立公共資訊圖書館"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 3
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "結合趣味漫畫與自然科學知識的熱門童書。",
+      "sources": [
+        "國立公共資訊圖書館年度借閱排行榜公開重點"
+      ],
+      "overall_rank": 22
+    },
+    {
+      "book_key": "解憂雜貨店",
+      "title": "解憂雜貨店",
+      "author": "東野圭吾",
+      "publisher": "",
+      "category": "文學類",
+      "subcategories": [
+        "療癒小說"
+      ],
+      "best_rank": 3,
+      "composite_score": 90.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 3
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "長銷不墜的溫馨奇幻經典，跨世代讀者皆喜愛。",
+      "sources": [
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》"
+      ],
+      "overall_rank": 23
+    },
+    {
+      "book_key": "天鵝與蝙蝠",
+      "title": "天鵝與蝙蝠",
+      "author": "東野圭吾",
+      "publisher": "",
+      "category": "文學類",
+      "subcategories": [
+        "推理懸疑"
+      ],
+      "best_rank": 4,
+      "composite_score": 85.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "臺北市立圖書館"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 4
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "東野圭吾長篇社會派推理大作。",
+      "sources": [
+        "臺北市立圖書館《臺北閱讀力觀察報告》公開重點"
+      ],
+      "overall_rank": 24
+    },
+    {
+      "book_key": "媽媽買綠豆",
+      "title": "媽媽，買綠豆！",
+      "author": "曾陽晴",
+      "publisher": "",
+      "category": "童書／繪本",
+      "subcategories": [
+        "台灣本土繪本"
+      ],
+      "best_rank": 4,
+      "composite_score": 85.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2024
+      ],
+      "latest_year": 2024,
+      "rank_by_year": {
+        "2024": 4
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "經典台灣在地生活繪本，數十年人氣不減。",
+      "sources": [
+        "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
+      ],
+      "overall_rank": 25
+    },
+    {
+      "book_key": "抱抱",
+      "title": "抱抱！",
+      "author": "傑茲．阿波羅",
+      "publisher": "",
+      "category": "童書／繪本",
+      "subcategories": [
+        "0-5歲嬰幼兒繪本"
+      ],
+      "best_rank": 4,
+      "composite_score": 85.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 4
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "情感連結啟蒙經典繪本，再度重回年度熱借榜。",
+      "sources": [
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
+      ],
+      "overall_rank": 26
+    },
+    {
+      "book_key": "企鵝演奏會",
+      "title": "企鵝演奏會",
+      "author": "陳彥伶",
+      "publisher": "",
+      "category": "童書／繪本",
+      "subcategories": [
+        "台灣本土繪本"
+      ],
+      "best_rank": 5,
+      "composite_score": 80.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2024
+      ],
+      "latest_year": 2024,
+      "rank_by_year": {
+        "2024": 5
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "音樂與合作主題本土繪本。",
+      "sources": [
+        "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
+      ],
+      "overall_rank": 27
+    },
+    {
+      "book_key": "錢先花光還是命先沒了長照4個90歲老人的我將如何面對老後生活",
+      "title": "錢先花光，還是命先沒了？長照4個90歲老人的我，將如何面對老後生活？",
+      "author": "小梶沙羅",
+      "publisher": "",
+      "category": "非文學類",
+      "subcategories": [
+        "社會科學／高齡長照"
+      ],
+      "best_rank": 5,
+      "composite_score": 80.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 5
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "114 年社會科學類榜首，反映台灣超高齡社會的長照與退休焦慮。",
+      "sources": [
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》"
+      ],
+      "overall_rank": 28
+    },
+    {
+      "book_key": "騎著恐龍去圖書館",
+      "title": "騎著恐龍去圖書館",
+      "author": "劉思源",
+      "publisher": "",
+      "category": "童書／繪本",
+      "subcategories": [
+        "台灣本土繪本"
+      ],
+      "best_rank": 5,
+      "composite_score": 80.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 5
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "台灣本土原創繪本亮點，引導孩子熟悉公共圖書館空間。",
+      "sources": [
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
+      ],
+      "overall_rank": 29
+    },
+    {
+      "book_key": "你好我是接體員",
+      "title": "你好，我是接體員",
+      "author": "大師兄",
+      "publisher": "",
+      "category": "非文學類",
+      "subcategories": [
+        "應用科學／生命關懷"
+      ],
+      "best_rank": 6,
+      "composite_score": 75.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 6
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "應用科學類冠軍，以溫暖幽默筆觸直面生死議題。",
+      "sources": [
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》"
+      ],
+      "overall_rank": 30
+    },
+    {
+      "book_key": "小兔踏踏上學去",
+      "title": "小兔踏踏上學去",
+      "author": "阿文",
+      "publisher": "",
+      "category": "童書／繪本",
+      "subcategories": [
+        "台灣本土繪本"
+      ],
+      "best_rank": 6,
+      "composite_score": 75.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 6
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "協助幼兒克服分離焦慮與校園生活適應。",
+      "sources": [
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
+      ],
+      "overall_rank": 31
+    },
+    {
+      "book_key": "致富心態",
+      "title": "致富心態：關於財富、貪婪與幸福的20堂理財課",
+      "author": "摩根．豪瑟",
+      "publisher": "",
+      "category": "非文學類",
+      "subcategories": [
+        "理財投資"
+      ],
+      "best_rank": 6,
+      "composite_score": 75.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2024
+      ],
+      "latest_year": 2024,
+      "rank_by_year": {
+        "2024": 6
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "理財行為心理學經典代表作。",
+      "sources": [
+        "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》"
+      ],
+      "overall_rank": 32
+    },
+    {
+      "book_key": "奇先生妙小姐",
+      "title": "奇先生妙小姐",
+      "author": "羅傑．哈格里夫茲",
+      "publisher": "",
+      "category": "童書／繪本",
+      "subcategories": [
+        "情緒啟蒙繪本"
+      ],
+      "best_rank": 7,
+      "composite_score": 70.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 7
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "鮮明角色與情緒性格認知系列，長期高借閱率。",
+      "sources": [
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
+      ],
+      "overall_rank": 33
+    },
+    {
+      "book_key": "股息cover我每一天",
+      "title": "股息Cover我每一天：600張存股達人絕不外傳的獲利秘技",
+      "author": "大俠武林",
+      "publisher": "",
+      "category": "非文學類",
+      "subcategories": [
+        "理財投資"
+      ],
+      "best_rank": 8,
+      "composite_score": 65.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2024
+      ],
+      "latest_year": 2024,
+      "rank_by_year": {
+        "2024": 8
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "台灣存股風潮代表書目。",
+      "sources": [
+        "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》"
+      ],
+      "overall_rank": 34
+    },
+    {
+      "book_key": "蔡康永的情商課",
+      "title": "蔡康永的情商課：為你自己活一次",
+      "author": "蔡康永",
+      "publisher": "",
+      "category": "非文學類",
+      "subcategories": [
+        "心理哲學"
+      ],
+      "best_rank": 8,
+      "composite_score": 65.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 8
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "自我覺察與情緒管理常青暢銷書。",
+      "sources": [
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》"
+      ],
+      "overall_rank": 35
+    },
+    {
+      "book_key": "一如既往",
+      "title": "一如既往：不變的人性法則與致富心態",
+      "author": "摩根．豪瑟",
+      "publisher": "",
+      "category": "非文學類",
+      "subcategories": [
+        "理財投資"
+      ],
+      "best_rank": 9,
+      "composite_score": 60.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 9
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "《致富心態》作者續作，探討長期決策與人性不變法則。",
+      "sources": [
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》"
+      ],
+      "overall_rank": 36
+    },
+    {
+      "book_key": "如何閱讀一本書",
+      "title": "如何閱讀一本書",
+      "author": "莫提默．艾德勒、查理．范多倫",
+      "publisher": "",
+      "category": "非文學類",
+      "subcategories": [
+        "學習筆記"
+      ],
+      "best_rank": 9,
+      "composite_score": 60.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2024
+      ],
+      "latest_year": 2024,
+      "rank_by_year": {
+        "2024": 9
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "連續 9 年蟬聯總類借閱榜首的閱讀方法論經典。",
+      "sources": [
+        "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（總類）"
+      ],
+      "overall_rank": 37
+    },
+    {
+      "book_key": "巨人的筆記",
+      "title": "巨人的筆記：改變人生的筆記術",
+      "author": "金翼漢",
+      "publisher": "",
+      "category": "非文學類",
+      "subcategories": [
+        "學習筆記"
+      ],
+      "best_rank": 10,
+      "composite_score": 55.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 10
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "114 年總類與高效學習筆記風潮代表作。",
+      "sources": [
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》"
+      ],
+      "overall_rank": 38
+    },
+    {
+      "book_key": "長期買進",
+      "title": "長期買進：財金教授周冠男的42堂自制力投資課",
+      "author": "周冠男",
+      "publisher": "",
+      "category": "非文學類",
+      "subcategories": [
+        "理財投資"
+      ],
+      "best_rank": 11,
+      "composite_score": 50.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 11
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "指數化投資與 ETF 長期持有熱門讀物。",
+      "sources": [
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》"
+      ],
+      "overall_rank": 39
+    },
+    {
+      "book_key": "古地名裡的台灣史",
+      "title": "古地名裡的台灣史：南部、東部、外島篇",
+      "author": "宋彥陞",
+      "publisher": "",
+      "category": "非文學類",
+      "subcategories": [
+        "史地文化"
+      ],
+      "best_rank": 12,
+      "composite_score": 45.0,
+      "total_borrow_count": null,
+      "appearances": 1,
+      "libraries": [
+        "國家圖書館（全國公共圖書館）"
+      ],
+      "years": [
+        2025
+      ],
+      "latest_year": 2025,
+      "rank_by_year": {
+        "2025": 12
+      },
+      "trend": "new",
+      "rank_delta": 0,
+      "note": "114 年史地類代表性冠軍，結合在地歷史與深度旅遊熱潮。",
+      "sources": [
+        "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》"
+      ],
+      "overall_rank": 40
+    }
+  ],
+  "records": [
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "臺北市立圖書館",
+      "category": "非文學類",
+      "subcategory": "自我成長",
+      "rank": 1,
+      "title": "原子習慣：細微改變帶來巨大成就的實證法則",
+      "author": "詹姆斯．克利爾",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "臺北市立圖書館《臺北閱讀力觀察報告》公開重點",
+      "note": "北市圖實體與電子書長期常勝軍。",
+      "file_source": "major_libraries_public_reports.json",
+      "book_key": "原子習慣",
+      "score": 100.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "臺北市立圖書館",
+      "category": "非文學類",
+      "subcategory": "心理哲學",
+      "rank": 2,
+      "title": "蛤蟆先生去看心理師",
+      "author": "羅伯．狄保德",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "臺北市立圖書館《臺北閱讀力觀察報告》公開重點",
+      "note": "北市圖電子書熱門借閱榜首常客。",
+      "file_source": "major_libraries_public_reports.json",
+      "book_key": "蛤蟆先生去看心理師",
+      "score": 95.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "臺北市立圖書館",
+      "category": "文學類",
+      "subcategory": "療癒小說",
+      "rank": 3,
+      "title": "不便利的便利店",
+      "author": "金浩然",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "臺北市立圖書館《臺北閱讀力觀察報告》公開重點",
+      "note": "北市圖文學小說類年度熱門代表。",
+      "file_source": "major_libraries_public_reports.json",
+      "book_key": "不便利的便利店",
+      "score": 90.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "臺北市立圖書館",
+      "category": "文學類",
+      "subcategory": "推理懸疑",
+      "rank": 4,
+      "title": "天鵝與蝙蝠",
+      "author": "東野圭吾",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "臺北市立圖書館《臺北閱讀力觀察報告》公開重點",
+      "note": "東野圭吾長篇社會派推理大作。",
+      "file_source": "major_libraries_public_reports.json",
+      "book_key": "天鵝與蝙蝠",
+      "score": 85.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "臺北市立圖書館",
+      "category": "非文學類",
+      "subcategory": "理財投資",
+      "rank": 5,
+      "title": "持續買進：資料科學家的投資終極解答",
+      "author": "尼克．馬朱利",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "臺北市立圖書館《臺北閱讀力觀察報告》公開重點",
+      "note": "北市圖電子書財經理財類熱借代表。",
+      "file_source": "major_libraries_public_reports.json",
+      "book_key": "持續買進",
+      "score": 80.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國立公共資訊圖書館",
+      "category": "非文學類",
+      "subcategory": "自我成長",
+      "rank": 1,
+      "title": "原子習慣：細微改變帶來巨大成就的實證法則",
+      "author": "詹姆斯．克利爾",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國立公共資訊圖書館年度借閱排行榜公開重點",
+      "note": "國資圖非文學類冠軍常客。",
+      "file_source": "major_libraries_public_reports.json",
+      "book_key": "原子習慣",
+      "score": 100.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國立公共資訊圖書館",
+      "category": "文學類",
+      "subcategory": "輕小說",
+      "rank": 1,
+      "title": "關於我轉生變成史萊姆這檔事",
+      "author": "伏瀨",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國立公共資訊圖書館年度借閱排行榜公開重點",
+      "note": "國資圖文學類／輕小說高人氣榜首。",
+      "file_source": "major_libraries_public_reports.json",
+      "book_key": "關於我轉生變成史萊姆這檔事",
+      "score": 100.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國立公共資訊圖書館",
+      "category": "文學類",
+      "subcategory": "輕小說／奇幻",
+      "rank": 2,
+      "title": "全知讀者視角",
+      "author": "sing N song",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國立公共資訊圖書館年度借閱排行榜公開重點",
+      "note": "跨小說與網漫改編熱潮，預約人數居高不下。",
+      "file_source": "major_libraries_public_reports.json",
+      "book_key": "全知讀者視角",
+      "score": 95.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國立公共資訊圖書館",
+      "category": "童書／繪本",
+      "subcategory": "6-11歲兒童橋樑書",
+      "rank": 1,
+      "title": "神奇樹屋系列",
+      "author": "瑪麗．波．奧斯本",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國立公共資訊圖書館年度借閱排行榜公開重點",
+      "note": "台灣學童最愛的知識冒險橋樑書系列。",
+      "file_source": "major_libraries_public_reports.json",
+      "book_key": "神奇樹屋系列",
+      "score": 100.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國立公共資訊圖書館",
+      "category": "童書／繪本",
+      "subcategory": "6-11歲兒童橋樑書",
+      "rank": 2,
+      "title": "怪傑佐羅力系列",
+      "author": "原裕",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國立公共資訊圖書館年度借閱排行榜公開重點",
+      "note": "小學中低年級自主閱讀長青霸榜系列。",
+      "file_source": "major_libraries_public_reports.json",
+      "book_key": "怪傑佐羅力系列",
+      "score": 95.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國立公共資訊圖書館",
+      "category": "童書／繪本",
+      "subcategory": "兒童知識漫畫",
+      "rank": 3,
+      "title": "科學實驗王系列",
+      "author": "Story a.",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國立公共資訊圖書館年度借閱排行榜公開重點",
+      "note": "結合趣味漫畫與自然科學知識的熱門童書。",
+      "file_source": "major_libraries_public_reports.json",
+      "book_key": "科學實驗王系列",
+      "score": 90.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "新北市立圖書館",
+      "category": "非文學類",
+      "subcategory": "心理哲學",
+      "rank": 1,
+      "title": "我可能錯了：森林智者的最後一堂人生課",
+      "author": "比約恩．納提科．林德布勞",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "新北市立圖書館年度熱門借閱公開重點",
+      "note": "心靈療癒與放下執念的跨館暢銷作。",
+      "file_source": "major_libraries_public_reports.json",
+      "book_key": "我可能錯了",
+      "score": 100.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "新北市立圖書館",
+      "category": "文學類",
+      "subcategory": "推理懸疑",
+      "rank": 2,
+      "title": "世界上最透明的故事",
+      "author": "杉井光",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "新北市立圖書館年度熱門借閱公開重點",
+      "note": "新北市圖預約與借閱雙料熱門小說。",
+      "file_source": "major_libraries_public_reports.json",
+      "book_key": "世界上最透明的故事",
+      "score": 95.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "新北市立圖書館",
+      "category": "非文學類",
+      "subcategory": "心理哲學",
+      "rank": 3,
+      "title": "被討厭的勇氣：自我啟發之父「阿德勒」的教導",
+      "author": "岸見一郎、古賀史健",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "新北市立圖書館年度熱門借閱公開重點",
+      "note": "多館同步長青熱借心理學名著。",
+      "file_source": "major_libraries_public_reports.json",
+      "book_key": "被討厭的勇氣",
+      "score": 90.0
+    },
+    {
+      "year": 2024,
+      "roc_year": 113,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "非文學類",
+      "subcategory": "自我成長",
+      "rank": 1,
+      "title": "原子習慣：細微改變帶來巨大成就的實證法則",
+      "author": "詹姆斯．克利爾",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
+      "note": "113 年全國公共圖書館總借閱榜冠軍，連續多年穩居榜首。",
+      "file_source": "ncl_2024_roc113.json",
+      "book_key": "原子習慣",
+      "score": 100.0
+    },
+    {
+      "year": 2024,
+      "roc_year": 113,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "非文學類",
+      "subcategory": "心理哲學",
+      "rank": 2,
+      "title": "蛤蟆先生去看心理師",
+      "author": "羅伯．狄保德",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
+      "note": "以童話寓言深入淺出介紹諮商心理學，實體與電子書皆大熱。",
+      "file_source": "ncl_2024_roc113.json",
+      "book_key": "蛤蟆先生去看心理師",
+      "score": 95.0
+    },
+    {
+      "year": 2024,
+      "roc_year": 113,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "非文學類",
+      "subcategory": "心理哲學",
+      "rank": 3,
+      "title": "被討厭的勇氣：自我啟發之父「阿德勒」的教導",
+      "author": "岸見一郎、古賀史健",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
+      "note": "阿德勒心理學經典，113 年總榜第 3 名、114 年重返第 1 名。",
+      "file_source": "ncl_2024_roc113.json",
+      "book_key": "被討厭的勇氣",
+      "score": 90.0
+    },
+    {
+      "year": 2024,
+      "roc_year": 113,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "文學類",
+      "subcategory": "療癒小說",
+      "rank": 4,
+      "title": "不便利的便利店",
+      "author": "金浩然",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
+      "note": "113 年語言文學類借閱第一名。",
+      "file_source": "ncl_2024_roc113.json",
+      "book_key": "不便利的便利店",
+      "score": 85.0
+    },
+    {
+      "year": 2024,
+      "roc_year": 113,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "非文學類",
+      "subcategory": "生命關懷",
+      "rank": 5,
+      "title": "火來了，快跑",
+      "author": "大師兄",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
+      "note": "殯葬職人系列作品，連續兩年攻佔全國總榜。",
+      "file_source": "ncl_2024_roc113.json",
+      "book_key": "火來了快跑",
+      "score": 80.0
+    },
+    {
+      "year": 2024,
+      "roc_year": 113,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "非文學類",
+      "subcategory": "理財投資",
+      "rank": 6,
+      "title": "致富心態：關於財富、貪婪與幸福的20堂理財課",
+      "author": "摩根．豪瑟",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
+      "note": "理財行為心理學經典代表作。",
+      "file_source": "ncl_2024_roc113.json",
+      "book_key": "致富心態",
+      "score": 75.0
+    },
+    {
+      "year": 2024,
+      "roc_year": 113,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "非文學類",
+      "subcategory": "理財投資",
+      "rank": 7,
+      "title": "持續買進：資料科學家的投資終極解答",
+      "author": "尼克．馬朱利",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
+      "note": "資料實證長期投資策略，深受上班族讀者青睞。",
+      "file_source": "ncl_2024_roc113.json",
+      "book_key": "持續買進",
+      "score": 70.0
+    },
+    {
+      "year": 2024,
+      "roc_year": 113,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "非文學類",
+      "subcategory": "理財投資",
+      "rank": 8,
+      "title": "股息Cover我每一天：600張存股達人絕不外傳的獲利秘技",
+      "author": "大俠武林",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
+      "note": "台灣存股風潮代表書目。",
+      "file_source": "ncl_2024_roc113.json",
+      "book_key": "股息cover我每一天",
+      "score": 65.0
+    },
+    {
+      "year": 2024,
+      "roc_year": 113,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "非文學類",
+      "subcategory": "學習筆記",
+      "rank": 9,
+      "title": "如何閱讀一本書",
+      "author": "莫提默．艾德勒、查理．范多倫",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（總類）",
+      "note": "連續 9 年蟬聯總類借閱榜首的閱讀方法論經典。",
+      "file_source": "ncl_2024_roc113.json",
+      "book_key": "如何閱讀一本書",
+      "score": 60.0
+    },
+    {
+      "year": 2024,
+      "roc_year": 113,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "童書／繪本",
+      "subcategory": "0-5歲嬰幼兒繪本",
+      "rank": 1,
+      "title": "麵包小偷",
+      "author": "柴田啟子",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
+      "note": "日本超人氣幽默繪本系列，風靡台灣親子圖書館。",
+      "file_source": "ncl_2024_roc113.json",
+      "book_key": "麵包小偷",
+      "score": 100.0
+    },
+    {
+      "year": 2024,
+      "roc_year": 113,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "童書／繪本",
+      "subcategory": "台灣本土繪本",
+      "rank": 2,
+      "title": "好忙的除夕",
+      "author": "翁藝珊",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
+      "note": "展現台灣年節文化與家庭團圓溫度的本土原創繪本。",
+      "file_source": "ncl_2024_roc113.json",
+      "book_key": "好忙的除夕",
+      "score": 95.0
+    },
+    {
+      "year": 2024,
+      "roc_year": 113,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "童書／繪本",
+      "subcategory": "台灣本土繪本",
+      "rank": 3,
+      "title": "朱瑞福的游泳課",
+      "author": "賴馬、賴曉妍",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
+      "note": "台灣人氣繪本作家賴馬系列作品，鼓勵孩子勇敢學習。",
+      "file_source": "ncl_2024_roc113.json",
+      "book_key": "朱瑞福的游泳課",
+      "score": 90.0
+    },
+    {
+      "year": 2024,
+      "roc_year": 113,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "童書／繪本",
+      "subcategory": "台灣本土繪本",
+      "rank": 4,
+      "title": "媽媽，買綠豆！",
+      "author": "曾陽晴",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
+      "note": "經典台灣在地生活繪本，數十年人氣不減。",
+      "file_source": "ncl_2024_roc113.json",
+      "book_key": "媽媽買綠豆",
+      "score": 85.0
+    },
+    {
+      "year": 2024,
+      "roc_year": 113,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "童書／繪本",
+      "subcategory": "台灣本土繪本",
+      "rank": 5,
+      "title": "企鵝演奏會",
+      "author": "陳彥伶",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
+      "note": "音樂與合作主題本土繪本。",
+      "file_source": "ncl_2024_roc113.json",
+      "book_key": "企鵝演奏會",
+      "score": 80.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "非文學類",
+      "subcategory": "心理哲學",
+      "rank": 1,
+      "title": "被討厭的勇氣：自我啟發之父「阿德勒」的教導",
+      "author": "岸見一郎、古賀史健",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
+      "note": "第五度重回哲學類榜首，並奪下 114 年全國總借閱冠軍。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "被討厭的勇氣",
+      "score": 100.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "文學類",
+      "subcategory": "療癒小說",
+      "rank": 2,
+      "title": "不便利的便利店",
+      "author": "金浩然",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
+      "note": "韓系療癒小說代表作，連續兩年霸榜語言文學熱門前茅。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "不便利的便利店",
+      "score": 95.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "文學類",
+      "subcategory": "療癒小說",
+      "rank": 3,
+      "title": "解憂雜貨店",
+      "author": "東野圭吾",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
+      "note": "長銷不墜的溫馨奇幻經典，跨世代讀者皆喜愛。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "解憂雜貨店",
+      "score": 90.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "文學類",
+      "subcategory": "推理懸疑",
+      "rank": 4,
+      "title": "世界上最透明的故事",
+      "author": "杉井光",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
+      "note": "結合實體紙本排版工藝的話題懸疑小說，引發圖書館預約潮。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "世界上最透明的故事",
+      "score": 85.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "非文學類",
+      "subcategory": "社會科學／高齡長照",
+      "rank": 5,
+      "title": "錢先花光，還是命先沒了？長照4個90歲老人的我，將如何面對老後生活？",
+      "author": "小梶沙羅",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
+      "note": "114 年社會科學類榜首，反映台灣超高齡社會的長照與退休焦慮。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "錢先花光還是命先沒了長照4個90歲老人的我將如何面對老後生活",
+      "score": 80.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "非文學類",
+      "subcategory": "應用科學／生命關懷",
+      "rank": 6,
+      "title": "你好，我是接體員",
+      "author": "大師兄",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
+      "note": "應用科學類冠軍，以溫暖幽默筆觸直面生死議題。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "你好我是接體員",
+      "score": 75.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "非文學類",
+      "subcategory": "生命關懷",
+      "rank": 7,
+      "title": "火來了，快跑",
+      "author": "大師兄",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
+      "note": "火化場第一線生命故事，與接體員系列雙雙攻佔總榜。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "火來了快跑",
+      "score": 70.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "非文學類",
+      "subcategory": "心理哲學",
+      "rank": 8,
+      "title": "蔡康永的情商課：為你自己活一次",
+      "author": "蔡康永",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
+      "note": "自我覺察與情緒管理常青暢銷書。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "蔡康永的情商課",
+      "score": 65.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "非文學類",
+      "subcategory": "理財投資",
+      "rank": 9,
+      "title": "一如既往：不變的人性法則與致富心態",
+      "author": "摩根．豪瑟",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
+      "note": "《致富心態》作者續作，探討長期決策與人性不變法則。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "一如既往",
+      "score": 60.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "非文學類",
+      "subcategory": "學習筆記",
+      "rank": 10,
+      "title": "巨人的筆記：改變人生的筆記術",
+      "author": "金翼漢",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
+      "note": "114 年總類與高效學習筆記風潮代表作。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "巨人的筆記",
+      "score": 55.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "非文學類",
+      "subcategory": "理財投資",
+      "rank": 11,
+      "title": "長期買進：財金教授周冠男的42堂自制力投資課",
+      "author": "周冠男",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
+      "note": "指數化投資與 ETF 長期持有熱門讀物。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "長期買進",
+      "score": 50.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "非文學類",
+      "subcategory": "史地文化",
+      "rank": 12,
+      "title": "古地名裡的台灣史：南部、東部、外島篇",
+      "author": "宋彥陞",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
+      "note": "114 年史地類代表性冠軍，結合在地歷史與深度旅遊熱潮。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "古地名裡的台灣史",
+      "score": 45.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "文學類",
+      "subcategory": "漫畫／推理",
+      "rank": 1,
+      "title": "名偵探柯南",
+      "author": "青山剛昌",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（漫畫類）",
+      "note": "第七度奪下全國公共圖書館漫畫類借閱冠軍。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "名偵探柯南",
+      "score": 100.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "文學類",
+      "subcategory": "漫畫／奇幻",
+      "rank": 2,
+      "title": "葬送的芙莉蓮",
+      "author": "山田鐘人、阿部司",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（漫畫類）",
+      "note": "動畫熱播帶動圖書館實體漫畫借閱飆升。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "葬送的芙莉蓮",
+      "score": 95.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "文學類",
+      "subcategory": "漫畫／療癒",
+      "rank": 3,
+      "title": "吉伊卡哇：這又小又可愛的傢伙",
+      "author": "Nagano",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（漫畫類）",
+      "note": "跨年齡層爆紅療癒系漫畫，114 年強勢入榜。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "吉伊卡哇",
+      "score": 90.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "童書／繪本",
+      "subcategory": "0-5歲嬰幼兒繪本",
+      "rank": 1,
+      "title": "小雞去露營",
+      "author": "工藤紀子",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
+      "note": "114 年 0-5 歲嬰幼兒圖書借閱冠軍，呼應親子露營熱潮。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "小雞去露營",
+      "score": 100.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "童書／繪本",
+      "subcategory": "0-5歲嬰幼兒繪本",
+      "rank": 2,
+      "title": "慢小黃出任務",
+      "author": "宮西達也",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
+      "note": "宮西達也溫情新作，傳達溫柔與慢活價值。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "慢小黃出任務",
+      "score": 95.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "童書／繪本",
+      "subcategory": "0-5歲嬰幼兒繪本",
+      "rank": 3,
+      "title": "我是霸王龍",
+      "author": "宮西達也",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
+      "note": "恐龍系列經典情感繪本，家長親子共讀首選。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "我是霸王龍",
+      "score": 90.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "童書／繪本",
+      "subcategory": "0-5歲嬰幼兒繪本",
+      "rank": 4,
+      "title": "抱抱！",
+      "author": "傑茲．阿波羅",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
+      "note": "情感連結啟蒙經典繪本，再度重回年度熱借榜。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "抱抱",
+      "score": 85.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "童書／繪本",
+      "subcategory": "台灣本土繪本",
+      "rank": 5,
+      "title": "騎著恐龍去圖書館",
+      "author": "劉思源",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
+      "note": "台灣本土原創繪本亮點，引導孩子熟悉公共圖書館空間。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "騎著恐龍去圖書館",
+      "score": 80.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "童書／繪本",
+      "subcategory": "台灣本土繪本",
+      "rank": 6,
+      "title": "小兔踏踏上學去",
+      "author": "阿文",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
+      "note": "協助幼兒克服分離焦慮與校園生活適應。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "小兔踏踏上學去",
+      "score": 75.0
+    },
+    {
+      "year": 2025,
+      "roc_year": 114,
+      "library": "國家圖書館（全國公共圖書館）",
+      "category": "童書／繪本",
+      "subcategory": "情緒啟蒙繪本",
+      "rank": 7,
+      "title": "奇先生妙小姐",
+      "author": "羅傑．哈格里夫茲",
+      "publisher": "",
+      "borrow_count": null,
+      "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
+      "note": "鮮明角色與情緒性格認知系列，長期高借閱率。",
+      "file_source": "ncl_2025_roc114.json",
+      "book_key": "奇先生妙小姐",
+      "score": 70.0
+    }
+  ]
+}

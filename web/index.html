@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>台灣公共圖書館熱門借閱書籍排行榜</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="badge-pill">台灣公共圖書館閱讀大數據統計</span>
+        <h1>台灣圖書館熱門借閱書籍排行榜</h1>
+        <p class="subtitle">
+          彙整國家圖書館《臺灣閱讀風貌》年度報告與各縣市公共圖書館公開榜單，
+          支援依文學、非文學、童書／繪本分類篩選，並可匯入自訂 CSV 即時重新統計。
+        </p>
+      </div>
+      <div class="hero-actions">
+        <button id="btnOpenImport" class="btn btn-primary" type="button">匯入 CSV 資料</button>
+        <button id="btnExportCsv" class="btn btn-secondary" type="button">匯出目前排行 CSV</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 統計摘要 KPI -->
+    <section class="kpi-grid" aria-label="排行榜摘要統計">
+      <article class="kpi-card">
+        <div class="kpi-label">彙整熱門書目</div>
+        <div class="kpi-value" id="kpiUniqueBooks">--</div>
+        <div class="kpi-sub" id="kpiTotalRecords">共 -- 筆上榜紀錄</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-label">文學類冠軍</div>
+        <div class="kpi-value kpi-book" id="kpiLitLeader">--</div>
+        <div class="kpi-sub" id="kpiLitMeta">--</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-label">非文學類冠軍</div>
+        <div class="kpi-value kpi-book" id="kpiNonLitLeader">--</div>
+        <div class="kpi-sub" id="kpiNonLitMeta">--</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-label">童書／繪本冠軍</div>
+        <div class="kpi-value kpi-book" id="kpiChildLeader">--</div>
+        <div class="kpi-sub" id="kpiChildMeta">--</div>
+      </article>
+    </section>
+
+    <!-- 篩選與搜尋工具列 -->
+    <section class="controls-card" aria-label="排行榜篩選條件">
+      <div class="category-tabs" id="categoryTabs" role="tablist">
+        <button class="tab active" data-category="ALL" role="tab" aria-selected="true">全部總榜</button>
+        <button class="tab" data-category="文學類" role="tab" aria-selected="false">文學類</button>
+        <button class="tab" data-category="非文學類" role="tab" aria-selected="false">非文學類</button>
+        <button class="tab" data-category="童書／繪本" role="tab" aria-selected="false">童書／繪本</button>
+      </div>
+
+      <div class="filter-row">
+        <div class="filter-group search-group">
+          <label for="searchInput">搜尋書名 / 作者 / 關鍵字</label>
+          <input id="searchInput" type="search" placeholder="例如：被討厭的勇氣、東野圭吾、繪本..." />
+        </div>
+        <div class="filter-group">
+          <label for="yearSelect">統計年度</label>
+          <select id="yearSelect">
+            <option value="ALL">全部年度（跨年綜合）</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="librarySelect">圖書館／來源</label>
+          <select id="librarySelect">
+            <option value="ALL">全部館別</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="sortSelect">排序方式</label>
+          <select id="sortSelect">
+            <option value="score">綜合熱度分（高→低）</option>
+            <option value="rank">官方最佳名次（前→後）</option>
+            <option value="appearances">跨館／跨年入榜次數</option>
+            <option value="borrow_count">已統計借閱冊數</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="subtag-bar" id="subtagBar"></div>
+    </section>
+
+    <!-- 視覺化圖表區 -->
+    <section class="charts-grid" aria-label="借閱統計視覺化圖表">
+      <article class="panel chart-panel">
+        <div class="panel-header">
+          <h2>Top 10 熱門借閱熱度排行</h2>
+          <span class="panel-hint" id="barChartHint">依目前篩選條件即時計算</span>
+        </div>
+        <div id="topBarChart" class="bar-chart"></div>
+      </article>
+
+      <article class="panel chart-panel">
+        <div class="panel-header">
+          <h2>三大分類書目分佈</h2>
+          <span class="panel-hint">點擊區塊可快速切換分類</span>
+        </div>
+        <div class="donut-wrapper">
+          <svg id="categoryDonut" viewBox="0 0 220 220" class="donut-svg" role="img" aria-label="三大分類分佈圖"></svg>
+          <div id="donutLegend" class="donut-legend"></div>
+        </div>
+      </article>
+    </section>
+
+    <!-- 排行榜主表 -->
+    <section class="panel table-panel" aria-label="熱門借閱書籍排行榜列表">
+      <div class="panel-header">
+        <div>
+          <h2 id="tableTitle">全部總榜</h2>
+          <p class="panel-desc" id="tableSubtitle">點擊任一書目可展開查看各館上榜紀錄與資料來源</p>
+        </div>
+        <span class="count-pill" id="resultCount">顯示 0 本</span>
+      </div>
+
+      <div class="table-responsive">
+        <table class="ranking-table">
+          <thead>
+            <tr>
+              <th class="col-rank">排名</th>
+              <th class="col-book">書名與作者</th>
+              <th class="col-cat">分類</th>
+              <th class="col-metric">綜合熱度 / 借閱數據</th>
+              <th class="col-libs">入榜館別與年度</th>
+              <th class="col-trend">趨勢</th>
+            </tr>
+          </thead>
+          <tbody id="rankingTbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 資料說明頁尾 -->
+    <footer class="footer-note">
+      <p>
+        <strong>資料說明與計分方式：</strong>
+        本系統內建資料整理自國家圖書館《113／114年臺灣閱讀風貌及全民閱讀力年度報告》及臺北市立圖書館、國立公共資訊圖書館、新北市立圖書館等公開年度閱讀報告。
+        由於官方公開報告多公布排名名次而非每書精確借閱總冊數，系統以「官方名次加權＋跨館入榜加成」計算綜合熱度分；
+        若您透過 CLI 或上方按鈕匯入含實際借閱次數之各館 CSV 報表，系統將自動加總並顯示精確借閱冊數。
+      </p>
+      <p class="meta-line" id="generatedAtText">最後更新時間：--</p>
+    </footer>
+  </main>
+
+  <!-- 匯入 CSV 彈窗 -->
+  <div id="importModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="importModalTitle">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="importModalTitle">匯入圖書館借閱排行榜 CSV</h3>
+        <button id="btnCloseModal" class="icon-btn" type="button" aria-label="關閉">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-desc">
+          支援標準中文欄位（<code>年度, 館別, 名次, 書名, 作者, 分類, 子分類, 借閱次數, 資料來源</code>）。
+          若透過 <code>python cli.py serve</code> 執行，上傳後將自動寫入 <code>data/raw/</code> 並重新產出所有報表。
+        </p>
+        <div class="modal-form-grid">
+          <div class="filter-group">
+            <label for="importLibrary">預設館別名稱（若 CSV 未填）</label>
+            <input id="importLibrary" type="text" value="高雄市立圖書館" />
+          </div>
+          <div class="filter-group">
+            <label for="importYear">預設年度（西元年）</label>
+            <input id="importYear" type="number" value="2025" min="2000" max="2035" />
+          </div>
+        </div>
+        <div class="dropzone" id="dropzone">
+          <input id="csvFileInput" type="file" accept=".csv,text/csv" />
+          <p><strong>選擇 CSV 檔案</strong> 或將檔案拖曳至此處</p>
+          <span class="dropzone-sub">支援 UTF-8 編碼 CSV（可使用下方範本建立）</span>
+        </div>
+        <div id="importStatus" class="import-status"></div>
+      </div>
+      <div class="modal-footer">
+        <button id="btnDownloadTemplate" class="btn btn-secondary" type="button">下載 CSV 範本</button>
+        <button id="btnConfirmImport" class="btn btn-primary" type="button" disabled>匯入並更新排行榜</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
