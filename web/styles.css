@@ -510,10 +510,36 @@ body {
   color: #2b1406;
 }
 
+.book-title-line {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
 .book-title {
   font-weight: 700;
   color: var(--text);
   font-size: 0.96rem;
+}
+
+.book-quick-link {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--primary);
+  background: #e7f3ee;
+  border: 1px solid #c5dfd3;
+  border-radius: 6px;
+  padding: 1px 6px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.book-quick-link:hover {
+  background: var(--primary);
+  color: #ffffff;
 }
 
 .book-author {
@@ -634,6 +660,43 @@ body {
 
 .detail-list li {
   margin-bottom: 4px;
+}
+
+.detail-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.detail-link-btn {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  background: #ffffff;
+  color: var(--text);
+  border: 1px solid var(--border);
+  transition: all 0.15s ease;
+}
+
+.detail-link-btn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: #f1f8f5;
+}
+
+.detail-link-btn.primary {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+}
+
+.detail-link-btn.primary:hover {
+  background: var(--primary-hover);
+  color: #ffffff;
 }
 
 /* 頁尾 */

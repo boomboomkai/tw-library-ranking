@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 16:58:03",
+  "generated_at": "2026-12-08 17:01:31",
   "summary": {
     "total_records": 50,
     "unique_books": 40,
@@ -80,6 +80,8 @@
       "trend": "steady",
       "rank_delta": 0,
       "note": "113 年全國公共圖書館總借閱榜冠軍，連續多年穩居榜首。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
         "國立公共資訊圖書館年度借閱排行榜公開重點",
@@ -116,6 +118,8 @@
       "trend": "up",
       "rank_delta": 2,
       "note": "第五度重回哲學類榜首，並奪下 114 年全國總借閱冠軍。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
@@ -152,6 +156,8 @@
       "trend": "up",
       "rank_delta": 2,
       "note": "韓系療癒小說代表作，連續兩年霸榜語言文學熱門前茅。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
@@ -186,6 +192,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "結合實體紙本排版工藝的話題懸疑小說，引發圖書館預約潮。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
         "新北市立圖書館年度熱門借閱公開重點"
@@ -221,6 +229,8 @@
       "trend": "steady",
       "rank_delta": 0,
       "note": "以童話寓言深入淺出介紹諮商心理學，實體與電子書皆大熱。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
         "臺北市立圖書館《臺北閱讀力觀察報告》公開重點"
@@ -253,6 +263,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "第七度奪下全國公共圖書館漫畫類借閱冠軍。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（漫畫類）"
       ],
@@ -284,6 +296,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "114 年 0-5 歲嬰幼兒圖書借閱冠軍，呼應親子露營熱潮。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
       ],
@@ -315,6 +329,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "心靈療癒與放下執念的跨館暢銷作。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "新北市立圖書館年度熱門借閱公開重點"
       ],
@@ -346,6 +362,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "台灣學童最愛的知識冒險橋樑書系列。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國立公共資訊圖書館年度借閱排行榜公開重點"
       ],
@@ -377,6 +395,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "國資圖文學類／輕小說高人氣榜首。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國立公共資訊圖書館年度借閱排行榜公開重點"
       ],
@@ -408,6 +428,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "日本超人氣幽默繪本系列，風靡台灣親子圖書館。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
       ],
@@ -439,6 +461,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "跨小說與網漫改編熱潮，預約人數居高不下。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國立公共資訊圖書館年度借閱排行榜公開重點"
       ],
@@ -470,6 +494,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "展現台灣年節文化與家庭團圓溫度的本土原創繪本。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
       ],
@@ -501,6 +527,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "小學中低年級自主閱讀長青霸榜系列。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國立公共資訊圖書館年度借閱排行榜公開重點"
       ],
@@ -532,6 +560,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "宮西達也溫情新作，傳達溫柔與慢活價值。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
       ],
@@ -563,6 +593,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "動畫熱播帶動圖書館實體漫畫借閱飆升。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（漫畫類）"
       ],
@@ -597,6 +629,8 @@
       "trend": "up",
       "rank_delta": 2,
       "note": "資料實證長期投資策略，深受上班族讀者青睞。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
         "臺北市立圖書館《臺北閱讀力觀察報告》公開重點"
@@ -631,6 +665,8 @@
       "trend": "down",
       "rank_delta": -2,
       "note": "火化場第一線生命故事，與接體員系列雙雙攻佔總榜。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》"
@@ -663,6 +699,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "跨年齡層爆紅療癒系漫畫，114 年強勢入榜。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（漫畫類）"
       ],
@@ -694,6 +732,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "恐龍系列經典情感繪本，家長親子共讀首選。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
       ],
@@ -725,6 +765,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "台灣人氣繪本作家賴馬系列作品，鼓勵孩子勇敢學習。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
       ],
@@ -756,6 +798,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "結合趣味漫畫與自然科學知識的熱門童書。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國立公共資訊圖書館年度借閱排行榜公開重點"
       ],
@@ -787,6 +831,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "長銷不墜的溫馨奇幻經典，跨世代讀者皆喜愛。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》"
       ],
@@ -818,6 +864,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "東野圭吾長篇社會派推理大作。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "臺北市立圖書館《臺北閱讀力觀察報告》公開重點"
       ],
@@ -849,6 +897,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "經典台灣在地生活繪本，數十年人氣不減。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
       ],
@@ -880,6 +930,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "情感連結啟蒙經典繪本，再度重回年度熱借榜。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
       ],
@@ -911,6 +963,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "音樂與合作主題本土繪本。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
       ],
@@ -942,6 +996,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "114 年社會科學類榜首，反映台灣超高齡社會的長照與退休焦慮。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》"
       ],
@@ -973,6 +1029,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "台灣本土原創繪本亮點，引導孩子熟悉公共圖書館空間。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
       ],
@@ -1004,6 +1062,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "應用科學類冠軍，以溫暖幽默筆觸直面生死議題。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》"
       ],
@@ -1035,6 +1095,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "協助幼兒克服分離焦慮與校園生活適應。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
       ],
@@ -1066,6 +1128,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "理財行為心理學經典代表作。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》"
       ],
@@ -1097,6 +1161,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "鮮明角色與情緒性格認知系列，長期高借閱率。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）"
       ],
@@ -1128,6 +1194,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "台灣存股風潮代表書目。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》"
       ],
@@ -1159,6 +1227,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "自我覺察與情緒管理常青暢銷書。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》"
       ],
@@ -1190,6 +1260,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "《致富心態》作者續作，探討長期決策與人性不變法則。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》"
       ],
@@ -1221,6 +1293,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "連續 9 年蟬聯總類借閱榜首的閱讀方法論經典。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（總類）"
       ],
@@ -1252,6 +1326,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "114 年總類與高效學習筆記風潮代表作。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》"
       ],
@@ -1283,6 +1359,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "指數化投資與 ETF 長期持有熱門讀物。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》"
       ],
@@ -1314,6 +1392,8 @@
       "trend": "new",
       "rank_delta": 0,
       "note": "114 年史地類代表性冠軍，結合在地歷史與深度旅遊熱潮。",
+      "url": "",
+      "isbn": "",
       "sources": [
         "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》"
       ],
@@ -1334,6 +1414,8 @@
       "borrow_count": null,
       "source": "臺北市立圖書館《臺北閱讀力觀察報告》公開重點",
       "note": "北市圖實體與電子書長期常勝軍。",
+      "url": "",
+      "isbn": "",
       "file_source": "major_libraries_public_reports.json",
       "book_key": "原子習慣",
       "score": 100.0
@@ -1351,6 +1433,8 @@
       "borrow_count": null,
       "source": "臺北市立圖書館《臺北閱讀力觀察報告》公開重點",
       "note": "北市圖電子書熱門借閱榜首常客。",
+      "url": "",
+      "isbn": "",
       "file_source": "major_libraries_public_reports.json",
       "book_key": "蛤蟆先生去看心理師",
       "score": 95.0
@@ -1368,6 +1452,8 @@
       "borrow_count": null,
       "source": "臺北市立圖書館《臺北閱讀力觀察報告》公開重點",
       "note": "北市圖文學小說類年度熱門代表。",
+      "url": "",
+      "isbn": "",
       "file_source": "major_libraries_public_reports.json",
       "book_key": "不便利的便利店",
       "score": 90.0
@@ -1385,6 +1471,8 @@
       "borrow_count": null,
       "source": "臺北市立圖書館《臺北閱讀力觀察報告》公開重點",
       "note": "東野圭吾長篇社會派推理大作。",
+      "url": "",
+      "isbn": "",
       "file_source": "major_libraries_public_reports.json",
       "book_key": "天鵝與蝙蝠",
       "score": 85.0
@@ -1402,6 +1490,8 @@
       "borrow_count": null,
       "source": "臺北市立圖書館《臺北閱讀力觀察報告》公開重點",
       "note": "北市圖電子書財經理財類熱借代表。",
+      "url": "",
+      "isbn": "",
       "file_source": "major_libraries_public_reports.json",
       "book_key": "持續買進",
       "score": 80.0
@@ -1419,6 +1509,8 @@
       "borrow_count": null,
       "source": "國立公共資訊圖書館年度借閱排行榜公開重點",
       "note": "國資圖非文學類冠軍常客。",
+      "url": "",
+      "isbn": "",
       "file_source": "major_libraries_public_reports.json",
       "book_key": "原子習慣",
       "score": 100.0
@@ -1436,6 +1528,8 @@
       "borrow_count": null,
       "source": "國立公共資訊圖書館年度借閱排行榜公開重點",
       "note": "國資圖文學類／輕小說高人氣榜首。",
+      "url": "",
+      "isbn": "",
       "file_source": "major_libraries_public_reports.json",
       "book_key": "關於我轉生變成史萊姆這檔事",
       "score": 100.0
@@ -1453,6 +1547,8 @@
       "borrow_count": null,
       "source": "國立公共資訊圖書館年度借閱排行榜公開重點",
       "note": "跨小說與網漫改編熱潮，預約人數居高不下。",
+      "url": "",
+      "isbn": "",
       "file_source": "major_libraries_public_reports.json",
       "book_key": "全知讀者視角",
       "score": 95.0
@@ -1470,6 +1566,8 @@
       "borrow_count": null,
       "source": "國立公共資訊圖書館年度借閱排行榜公開重點",
       "note": "台灣學童最愛的知識冒險橋樑書系列。",
+      "url": "",
+      "isbn": "",
       "file_source": "major_libraries_public_reports.json",
       "book_key": "神奇樹屋系列",
       "score": 100.0
@@ -1487,6 +1585,8 @@
       "borrow_count": null,
       "source": "國立公共資訊圖書館年度借閱排行榜公開重點",
       "note": "小學中低年級自主閱讀長青霸榜系列。",
+      "url": "",
+      "isbn": "",
       "file_source": "major_libraries_public_reports.json",
       "book_key": "怪傑佐羅力系列",
       "score": 95.0
@@ -1504,6 +1604,8 @@
       "borrow_count": null,
       "source": "國立公共資訊圖書館年度借閱排行榜公開重點",
       "note": "結合趣味漫畫與自然科學知識的熱門童書。",
+      "url": "",
+      "isbn": "",
       "file_source": "major_libraries_public_reports.json",
       "book_key": "科學實驗王系列",
       "score": 90.0
@@ -1521,6 +1623,8 @@
       "borrow_count": null,
       "source": "新北市立圖書館年度熱門借閱公開重點",
       "note": "心靈療癒與放下執念的跨館暢銷作。",
+      "url": "",
+      "isbn": "",
       "file_source": "major_libraries_public_reports.json",
       "book_key": "我可能錯了",
       "score": 100.0
@@ -1538,6 +1642,8 @@
       "borrow_count": null,
       "source": "新北市立圖書館年度熱門借閱公開重點",
       "note": "新北市圖預約與借閱雙料熱門小說。",
+      "url": "",
+      "isbn": "",
       "file_source": "major_libraries_public_reports.json",
       "book_key": "世界上最透明的故事",
       "score": 95.0
@@ -1555,6 +1661,8 @@
       "borrow_count": null,
       "source": "新北市立圖書館年度熱門借閱公開重點",
       "note": "多館同步長青熱借心理學名著。",
+      "url": "",
+      "isbn": "",
       "file_source": "major_libraries_public_reports.json",
       "book_key": "被討厭的勇氣",
       "score": 90.0
@@ -1572,6 +1680,8 @@
       "borrow_count": null,
       "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
       "note": "113 年全國公共圖書館總借閱榜冠軍，連續多年穩居榜首。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2024_roc113.json",
       "book_key": "原子習慣",
       "score": 100.0
@@ -1589,6 +1699,8 @@
       "borrow_count": null,
       "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
       "note": "以童話寓言深入淺出介紹諮商心理學，實體與電子書皆大熱。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2024_roc113.json",
       "book_key": "蛤蟆先生去看心理師",
       "score": 95.0
@@ -1606,6 +1718,8 @@
       "borrow_count": null,
       "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
       "note": "阿德勒心理學經典，113 年總榜第 3 名、114 年重返第 1 名。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2024_roc113.json",
       "book_key": "被討厭的勇氣",
       "score": 90.0
@@ -1623,6 +1737,8 @@
       "borrow_count": null,
       "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
       "note": "113 年語言文學類借閱第一名。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2024_roc113.json",
       "book_key": "不便利的便利店",
       "score": 85.0
@@ -1640,6 +1756,8 @@
       "borrow_count": null,
       "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
       "note": "殯葬職人系列作品，連續兩年攻佔全國總榜。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2024_roc113.json",
       "book_key": "火來了快跑",
       "score": 80.0
@@ -1657,6 +1775,8 @@
       "borrow_count": null,
       "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
       "note": "理財行為心理學經典代表作。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2024_roc113.json",
       "book_key": "致富心態",
       "score": 75.0
@@ -1674,6 +1794,8 @@
       "borrow_count": null,
       "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
       "note": "資料實證長期投資策略，深受上班族讀者青睞。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2024_roc113.json",
       "book_key": "持續買進",
       "score": 70.0
@@ -1691,6 +1813,8 @@
       "borrow_count": null,
       "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》",
       "note": "台灣存股風潮代表書目。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2024_roc113.json",
       "book_key": "股息cover我每一天",
       "score": 65.0
@@ -1708,6 +1832,8 @@
       "borrow_count": null,
       "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（總類）",
       "note": "連續 9 年蟬聯總類借閱榜首的閱讀方法論經典。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2024_roc113.json",
       "book_key": "如何閱讀一本書",
       "score": 60.0
@@ -1725,6 +1851,8 @@
       "borrow_count": null,
       "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
       "note": "日本超人氣幽默繪本系列，風靡台灣親子圖書館。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2024_roc113.json",
       "book_key": "麵包小偷",
       "score": 100.0
@@ -1742,6 +1870,8 @@
       "borrow_count": null,
       "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
       "note": "展現台灣年節文化與家庭團圓溫度的本土原創繪本。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2024_roc113.json",
       "book_key": "好忙的除夕",
       "score": 95.0
@@ -1759,6 +1889,8 @@
       "borrow_count": null,
       "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
       "note": "台灣人氣繪本作家賴馬系列作品，鼓勵孩子勇敢學習。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2024_roc113.json",
       "book_key": "朱瑞福的游泳課",
       "score": 90.0
@@ -1776,6 +1908,8 @@
       "borrow_count": null,
       "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
       "note": "經典台灣在地生活繪本，數十年人氣不減。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2024_roc113.json",
       "book_key": "媽媽買綠豆",
       "score": 85.0
@@ -1793,6 +1927,8 @@
       "borrow_count": null,
       "source": "國家圖書館《113年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
       "note": "音樂與合作主題本土繪本。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2024_roc113.json",
       "book_key": "企鵝演奏會",
       "score": 80.0
@@ -1810,6 +1946,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
       "note": "第五度重回哲學類榜首，並奪下 114 年全國總借閱冠軍。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "被討厭的勇氣",
       "score": 100.0
@@ -1827,6 +1965,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
       "note": "韓系療癒小說代表作，連續兩年霸榜語言文學熱門前茅。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "不便利的便利店",
       "score": 95.0
@@ -1844,6 +1984,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
       "note": "長銷不墜的溫馨奇幻經典，跨世代讀者皆喜愛。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "解憂雜貨店",
       "score": 90.0
@@ -1861,6 +2003,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
       "note": "結合實體紙本排版工藝的話題懸疑小說，引發圖書館預約潮。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "世界上最透明的故事",
       "score": 85.0
@@ -1878,6 +2022,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
       "note": "114 年社會科學類榜首，反映台灣超高齡社會的長照與退休焦慮。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "錢先花光還是命先沒了長照4個90歲老人的我將如何面對老後生活",
       "score": 80.0
@@ -1895,6 +2041,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
       "note": "應用科學類冠軍，以溫暖幽默筆觸直面生死議題。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "你好我是接體員",
       "score": 75.0
@@ -1912,6 +2060,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
       "note": "火化場第一線生命故事，與接體員系列雙雙攻佔總榜。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "火來了快跑",
       "score": 70.0
@@ -1929,6 +2079,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
       "note": "自我覺察與情緒管理常青暢銷書。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "蔡康永的情商課",
       "score": 65.0
@@ -1946,6 +2098,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
       "note": "《致富心態》作者續作，探討長期決策與人性不變法則。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "一如既往",
       "score": 60.0
@@ -1963,6 +2117,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
       "note": "114 年總類與高效學習筆記風潮代表作。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "巨人的筆記",
       "score": 55.0
@@ -1980,6 +2136,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
       "note": "指數化投資與 ETF 長期持有熱門讀物。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "長期買進",
       "score": 50.0
@@ -1997,6 +2155,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》",
       "note": "114 年史地類代表性冠軍，結合在地歷史與深度旅遊熱潮。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "古地名裡的台灣史",
       "score": 45.0
@@ -2014,6 +2174,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（漫畫類）",
       "note": "第七度奪下全國公共圖書館漫畫類借閱冠軍。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "名偵探柯南",
       "score": 100.0
@@ -2031,6 +2193,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（漫畫類）",
       "note": "動畫熱播帶動圖書館實體漫畫借閱飆升。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "葬送的芙莉蓮",
       "score": 95.0
@@ -2048,6 +2212,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（漫畫類）",
       "note": "跨年齡層爆紅療癒系漫畫，114 年強勢入榜。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "吉伊卡哇",
       "score": 90.0
@@ -2065,6 +2231,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
       "note": "114 年 0-5 歲嬰幼兒圖書借閱冠軍，呼應親子露營熱潮。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "小雞去露營",
       "score": 100.0
@@ -2082,6 +2250,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
       "note": "宮西達也溫情新作，傳達溫柔與慢活價值。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "慢小黃出任務",
       "score": 95.0
@@ -2099,6 +2269,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
       "note": "恐龍系列經典情感繪本，家長親子共讀首選。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "我是霸王龍",
       "score": 90.0
@@ -2116,6 +2288,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
       "note": "情感連結啟蒙經典繪本，再度重回年度熱借榜。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "抱抱",
       "score": 85.0
@@ -2133,6 +2307,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
       "note": "台灣本土原創繪本亮點，引導孩子熟悉公共圖書館空間。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "騎著恐龍去圖書館",
       "score": 80.0
@@ -2150,6 +2326,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
       "note": "協助幼兒克服分離焦慮與校園生活適應。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "小兔踏踏上學去",
       "score": 75.0
@@ -2167,6 +2345,8 @@
       "borrow_count": null,
       "source": "國家圖書館《114年臺灣閱讀風貌及全民閱讀力年度報告》（嬰幼兒榜）",
       "note": "鮮明角色與情緒性格認知系列，長期高借閱率。",
+      "url": "",
+      "isbn": "",
       "file_source": "ncl_2025_roc114.json",
       "book_key": "奇先生妙小姐",
       "score": 70.0

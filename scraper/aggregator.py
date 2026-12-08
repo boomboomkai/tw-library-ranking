@@ -136,6 +136,10 @@ def build_rankings(
             else:
                 trend = "steady"
 
+        # 優先取有明確指定連結或 ISBN 的紀錄
+        custom_url = next((x.get("url", "") for x in items_sorted if x.get("url")), "")
+        isbn = next((x.get("isbn", "") for x in items_sorted if x.get("isbn")), "")
+
         aggregated_books.append(
             {
                 "book_key": key,
@@ -155,6 +159,8 @@ def build_rankings(
                 "trend": trend,
                 "rank_delta": rank_delta,
                 "note": rep.get("note", ""),
+                "url": custom_url,
+                "isbn": isbn,
                 "sources": sorted({x["source"] for x in items}),
             }
         )

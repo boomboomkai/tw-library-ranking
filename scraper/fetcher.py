@@ -39,6 +39,8 @@ FIELD_ALIASES: dict[str, list[str]] = {
     "library": ["library", "館別", "圖書館", "圖書館名稱", "來源館別", "縣市"],
     "source": ["source", "資料來源", "來源說明", "出處"],
     "note": ["note", "備註", "簡介", "特色", "說明"],
+    "url": ["url", "book_url", "link", "連結", "網址", "介紹連結", "書籍網址"],
+    "isbn": ["isbn", "isbn13", "isbn10", "國際標準書號"],
 }
 
 
@@ -194,6 +196,8 @@ def _map_row_fields(
         "borrow_count": borrow_count,
         "source": source,
         "note": str(pick("note") or "").strip(),
+        "url": str(pick("url") or "").strip(),
+        "isbn": str(pick("isbn") or "").strip(),
     }
 
 

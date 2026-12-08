@@ -65,6 +65,47 @@ const el = {
   importStatus: document.getElementById("importStatus"),
 };
 
+/** 取得主書名（去除副標題與書名號，提高各大書店與圖書館檢索命中率） */
+function getPrimaryTitle(title) {
+  const cleaned = String(title || "").replace(/[《》]/g, "").trim();
+  const primary = cleaned.split(/[:：]/)[0].trim();
+  return primary.length >= 2 ? primary : cleaned;
+}
+
+/** 產生該書籍的外部介紹頁與台灣圖書館借閱查詢連結 */
+function buildBookLinks(book) {
+  const keyword = getPrimaryTitle(book.title);
+  const q = encodeURIComponent(keyword);
+  const links = [];
+
+  if (book.url && /^https?:\/\//i.test(book.url)) {
+    links.push({ label: "指定書籍介紹頁", url: book.url, primary: true });
+  }
+  links.push(
+    {
+      label: "博客來書籍介紹",
+      url: `https://search.books.com.tw/search/query/key/${q}/cat/BKA`,
+      primary: !book.url,
+    },
+    {
+      label: "誠品線上介紹",
+      url: `https://www.eslite.com/Search?keyword=${q}`,
+      primary: false,
+    },
+    {
+      label: "國資圖電子書借閱",
+      url: `https://ebook.nlpi.edu.tw/search?search_field=TI&search_input=${q}`,
+      primary: false,
+    },
+    {
+      label: "北市圖館藏查詢",
+      url: `https://book.tpml.edu.tw/search?searchField=FullText&searchInput=${q}`,
+      primary: false,
+    }
+  );
+  return links;
+}
+
 /** HTML 跳脫防 XSS */
 function esc(str) {
   return String(str ?? "")
@@ -130,6 +171,8 @@ function getFilteredBooks() {
       trend: baseInfo ? baseInfo.trend : "new",
       rank_delta: baseInfo ? baseInfo.rank_delta : 0,
       note: rep.note || (baseInfo ? baseInfo.note : ""),
+      url: rep.url || (baseInfo ? baseInfo.url : ""),
+      isbn: rep.isbn || (baseInfo ? baseInfo.isbn : ""),
       items: sortedItems,
     });
   }
@@ -412,12 +455,17 @@ function renderTable(books) {
       .map((l) => `<span class="lib-tag">${esc(l)}</span>`)
       .join("");
     const yearText = b.years.map((y) => `${y}年`).join("、");
+    const bookLinks = buildBookLinks(b);
+    const primaryLink = bookLinks[0];
 
     rowsHtml.push(`
       <tr class="ranking-row" data-key="${esc(b.book_key)}">
         <td><span class="${rankClass}">${rankNum}</span></td>
         <td>
-          <div class="book-title">${esc(b.title)}</div>
+          <div class="book-title-line">
+            <span class="book-title">${esc(b.title)}</span>
+            <a class="book-quick-link" href="${esc(primaryLink.url)}" target="_blank" rel="noopener noreferrer" title="前往${esc(primaryLink.label)}">簡介 ↗</a>
+          </div>
           <div class="book-author">${esc(b.author)}</div>
         </td>
         <td>
@@ -443,13 +491,22 @@ function renderTable(books) {
         })
         .join("");
 
+      const linkBtns = bookLinks
+        .map(
+          (lk) =>
+            `<a class="detail-link-btn ${lk.primary ? "primary" : ""}" href="${esc(lk.url)}" target="_blank" rel="noopener noreferrer">${esc(lk.label)} ↗</a>`
+        )
+        .join("");
+
       rowsHtml.push(`
         <tr class="detail-row">
           <td colspan="6">
             <div class="detail-box">
               <div>
                 <h4>書籍亮點與入榜備註</h4>
-                <p style="margin:0;">${esc(b.note || "公共圖書館年度熱門借閱推薦書目。")}</p>
+                <p style="margin:0 0 12px;">${esc(b.note || "公共圖書館年度熱門借閱推薦書目。")}</p>
+                <h4>書籍介紹與館藏借閱</h4>
+                <div class="detail-links">${linkBtns}</div>
               </div>
               <div>
                 <h4>各館與歷年上榜明細（共 ${b.items.length} 筆）</h4>
@@ -683,8 +740,9 @@ function bindEvents() {
   el.categoryDonut.addEventListener("click", handleDonutClick);
   el.donutLegend.addEventListener("click", handleDonutClick);
 
-  // 點擊排行榜列展開詳情
+  // 點擊排行榜列展開詳情（點擊外部連結按鈕時不觸發收合）
   el.rankingTbody.addEventListener("click", (e) => {
+    if (e.target.closest("a")) return;
     const row = e.target.closest(".ranking-row");
     if (!row) return;
     const key = row.dataset.key;
